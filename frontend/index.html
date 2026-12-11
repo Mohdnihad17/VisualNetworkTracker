@@ -14,7 +14,7 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
     <script src="dashboard.js" defer></script>
 </head>
-
+c
 <body>
 
     <!-- Top Navigation Bar -->
@@ -63,7 +63,7 @@
         <div class="nav-right">
             <div class="toggle-switch">
                 <label>
-                    <input type="checkbox" id="training-mode-toggle">
+                    <input type="checkbox" id="training-mode-toggle"        aria-label="Training Mode">
                     <span class="slider"></span>
                 </label>
                 <span class="toggle-label">Training Mode</span>
@@ -71,7 +71,7 @@
             <button id="report-btn" onclick="generateAndDownloadReport()" class="btn-generate-report">
                 📄 GENERATE REPORT
             </button>
-            <button id="reset-btn" onclick="resetDatabase()" title="Reset Database" style="
+            <button id="reset-btn" onclick="resetDatabase()" title="Reset Database" aria-label="Reset Database" style="
                       width:36px;height:36px;
                       border-radius:50%;
                       background:rgba(255,255,255,0.03);
@@ -86,7 +86,7 @@
                       justify-content:center;">
                 ↺
             </button>
-            <button class="btn btn-icon" id="btn-tour" title="Guided Tour">?</button>
+            <button class="btn btn-icon" id="btn-tour" title="Guided Tour" aria-label="Start guided tour">?</button>
         </div>
     </header>
 
